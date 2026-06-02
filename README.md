@@ -1,5 +1,5 @@
 ## Hi there 👋 I'm Mahesh
-🎓 MCA Student
+🎓 MCA Graduate
 
 📊 Data Analytics & AI/ML Enthusiast
 
