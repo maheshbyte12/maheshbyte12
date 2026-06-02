@@ -1,4 +1,12 @@
-## Hi there 👋
+## Hi there 👋 I'm Mahesh
+
+🎓 MCA Student
+📊 Data Analytics & AI/ML Enthusiast
+🐍 Python | SQL | Power BI | Machine Learning
+🌐 HTML | CSS | Bootstrap | JavaScript
+📈 Turning data into insights and ideas into projects
+🚀 Open to internships and entry-level opportunities
+
 
 <!--
 **maheshbyte12/maheshbyte12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
