@@ -1,11 +1,12 @@
 ## Hi there 👋 I'm Mahesh
 
-🎓 MCA Student
-📊 Data Analytics & AI/ML Enthusiast
-🐍 Python | SQL | Power BI | Machine Learning
-🌐 HTML | CSS | Bootstrap | JavaScript
-📈 Turning data into insights and ideas into projects
-🚀 Open to internships and entry-level opportunities
+🎓 MCA Student /n
+📊 Data Analytics & AI/ML Enthusiast/n
+🐍 Python | SQL | Power BI | Machine Learning /n
+🌐 HTML | CSS | Bootstrap | JavaScript /n
+📈 Turning data into insights and ideas into projects /n
+🚀 Open to internships and entry-level opportunities /n
+📫 Reach me: maheshpatil2168@gmail.com
 
 
 <!--
